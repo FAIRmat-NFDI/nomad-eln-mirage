@@ -6,7 +6,7 @@ This `nomad` plugin was generated with `Cookiecutter` along with `@nomad`'s [`co
 
 ## Development
 
-If you want to develop locally this plugin, clone the project and in the plugin folder, create a virtual environment (you can use Python 3.10, 3.11 or 3.12):
+For local development, clone the project and create a virtual environment with Python 3.11 or newer.
 ```sh
 git clone https://github.com/Sideboard/nomad-eln-mirage.git
 cd nomad-eln-mirage

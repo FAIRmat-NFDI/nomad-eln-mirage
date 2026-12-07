@@ -7,7 +7,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "License :: OSI Approved :: MIT License",
@@ -16,7 +15,7 @@ name = "nomad-eln-mirage"
 description = "Exemplatory schema plugin for testing ELNs"
 version = "0.6.2"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Sascha Klawohn", email = "sascha.klawohn@physik.hu-berlin.de" },
 ]
@@ -37,7 +36,7 @@ dev = [
     "pytest",
     "structlog",
     "mkdocs",
-    "mkdocs-material==8.1.1",
+    "mkdocs-material>=9.7.7,<10",
     "pymdown-extensions",
     "mkdocs-click",
     "pytest-asyncio",
